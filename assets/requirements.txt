@@ -1,1 +1,7 @@
-IyBqc29ucGlja2xlPT0xLjQuMgojIHNjaG9sYXJseT09MS41LjEKc2Nob2xhcmx5PT0xLjcuMTEKZnJlZS1wcm94eT09MS4xLjMKaHR0cHg+PTAuMjQKcmVxdWVzdHM+PTIuMzEKZmFrZS11c2VyYWdlbnQ+PTEuNAo=
+# jsonpickle==1.4.2
+# scholarly==1.5.1
+scholarly==1.7.11
+free-proxy==1.1.3
+httpx>=0.24
+requests>=2.31
+fake-useragent>=1.4

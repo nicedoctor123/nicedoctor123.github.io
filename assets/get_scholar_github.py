@@ -1,1 +1,215 @@
-aW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lCmltcG9ydCBvcwppbXBvcnQgcmVxdWVzdHMKaW1wb3J0IHNpZ25hbApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KIyAgT3duZXIgc2V0dGluZ3M6IGNoYW5nZSB0aGVzZSB0d28gdmFsdWVzIHdoZW4gdGhlIHByb2ZpbGUgbW92ZXMuCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KU0NIT0xBUl9BVVRIT1JfSUQgPSAiRG5KSk9YSUFBQUFKIiAgICMgaHR0cHM6Ly9zY2hvbGFyLmdvb2dsZS5jb20vY2l0YXRpb25zP3VzZXI9RG5KSk9YSUFBQUFKCgojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiMgIOWFqOWxgOi2heaXtuaOp+WItu+8iOeUqOS6jumZkOWItuaVtOS4qiBzY2hvbGFybHkg5rWB56iL5pyA5aSaIDYwIOenku+8iQojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CmNsYXNzIFRpbWVvdXRFeGNlcHRpb24oRXhjZXB0aW9uKToKICAgIHBhc3MKCmRlZiB0aW1lb3V0X2hhbmRsZXIoc2lnbnVtLCBmcmFtZSk6CiAgICByYWlzZSBUaW1lb3V0RXhjZXB0aW9uKCkKCgpkZWYgd3JpdGVfanNvbl9hdG9taWMocGF0aCwgZGF0YSk6CiAgICAiIiJSZXBsYWNlIGJhZGdlIGRhdGEgb25seSBhZnRlciB0aGUgbmV3IEpTT04gaGFzIGJlZW4gZnVsbHkgd3JpdHRlbi4iIiIKICAgIG91dHB1dF9wYXRoID0gUGF0aChwYXRoKQogICAgb3V0cHV0X3BhdGgucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHRtcF9wYXRoID0gb3V0cHV0X3BhdGgud2l0aF9zdWZmaXgob3V0cHV0X3BhdGguc3VmZml4ICsgIi50bXAiKQogICAgd2l0aCB0bXBfcGF0aC5vcGVuKCd3JykgYXMgZjoKICAgICAgICBqc29uLmR1bXAoZGF0YSwgZiwgZW5zdXJlX2FzY2lpPUZhbHNlKQogICAgdG1wX3BhdGgucmVwbGFjZShvdXRwdXRfcGF0aCkKCgojID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09CiMgIEdvb2dsZSBTY2hvbGFyIGNpdGF0aW9uIHVwZGF0ZSAoU2VycEFwaSBwcmVmZXJyZWQsIGRpcmVjdCBhY2Nlc3MgZmFsbGJhY2spCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZGVmIGdldF9zY2hvbGFyKCk6CiAgICBzZXJwYXBpX2tleSA9IG9zLmVudmlyb24uZ2V0KCJTRVJQQVBJX0tFWSIpCiAgICBpZiBzZXJwYXBpX2tleToKICAgICAgICByZXNwb25zZSA9IHJlcXVlc3RzLmdldCgKICAgICAgICAgICAgImh0dHBzOi8vc2VycGFwaS5jb20vc2VhcmNoLmpzb24iLAogICAgICAgICAgICBwYXJhbXM9ewogICAgICAgICAgICAgICAgImVuZ2luZSI6ICJnb29nbGVfc2Nob2xhcl9hdXRob3IiLAogICAgICAgICAgICAgICAgImF1dGhvcl9pZCI6IFNDSE9MQVJfQVVUSE9SX0lELAogICAgICAgICAgICAgICAgImFwaV9rZXkiOiBzZXJwYXBpX2tleSwKICAgICAgICAgICAgfSwKICAgICAgICAgICAgdGltZW91dD0zMCwKICAgICAgICApCiAgICAgICAgcmVzcG9uc2UucmFpc2VfZm9yX3N0YXR1cygpCiAgICAgICAgZGF0YSA9IHJlc3BvbnNlLmpzb24oKQogICAgICAgIHRhYmxlID0gZGF0YS5nZXQoImNpdGVkX2J5Iiwge30pLmdldCgidGFibGUiLCBbXSkKICAgICAgICBjaXRhdGlvbnMgPSB0YWJsZVswXS5nZXQoImNpdGF0aW9ucyIsIHt9KS5nZXQoImFsbCIpIGlmIHRhYmxlIGVsc2UgTm9uZQogICAgICAgIHRyeToKICAgICAgICAgICAgY2l0YXRpb25zID0gaW50KGNpdGF0aW9ucykKICAgICAgICBleGNlcHQgKFR5cGVFcnJvciwgVmFsdWVFcnJvcikgYXMgZXhjOgogICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoIlNlcnBBcGkgcmVzcG9uc2UgZGlkIG5vdCBjb250YWluIGEgY2l0YXRpb24gY291bnQiKQogICAgICAgIHdyaXRlX3NjaG9sYXJfYmFkZ2UoY2l0YXRpb25zKQogICAgICAgIHByaW50KCJHb29nbGUgU2Nob2xhciBkYXRhIHVwZGF0ZWQgdGhyb3VnaCBTZXJwQXBpOiIsIGNpdGF0aW9ucykKICAgICAgICByZXR1cm4KCiAgICBwcmludCgiU0VSUEFQSV9LRVkgaXMgbm90IGNvbmZpZ3VyZWQ7IGZhbGxpbmcgYmFjayB0byBkaXJlY3QgR29vZ2xlIFNjaG9sYXIgYWNjZXNzIikKICAgIGZyb20gc2Nob2xhcmx5IGltcG9ydCBzY2hvbGFybHkKCiAgICAjIOiuvue9ruaVtOS4qiBnZXRfc2Nob2xhciDnmoTotoXml7bml7bpl7TvvIjljZXkvY3vvJrnp5LvvIkKICAgIHNpZ25hbC5zaWduYWwoc2lnbmFsLlNJR0FMUk0sIHRpbWVvdXRfaGFuZGxlcikKICAgIHNpZ25hbC5hbGFybSg2MCkKCiAgICB0cnk6CiAgICAgICAgc2Nob2xhcmx5LnNldF90aW1lb3V0KDEwKQogICAgICAgIHNjaG9sYXJseS5zZXRfcmV0cmllcygxKQogICAgICAgIGF1dGhvciA9IHNjaG9sYXJseS5zZWFyY2hfYXV0aG9yX2lkKFNDSE9MQVJfQVVUSE9SX0lEKQogICAgICAgIHNjaG9sYXJseS5maWxsKGF1dGhvciwgc2VjdGlvbnM9WydiYXNpY3MnLCAnaW5kaWNlcycsICdjb3VudHMnXSkKICAgIGV4Y2VwdCBUaW1lb3V0RXhjZXB0aW9uIGFzIGV4YzoKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoIkdvb2dsZSBTY2hvbGFyIHJlcXVlc3QgZXhjZWVkZWQgNjAgc2Vjb25kcyIpIGZyb20gZXhjCiAgICBmaW5hbGx5OgogICAgICAgIHNpZ25hbC5hbGFybSgwKQoKICAgIHdyaXRlX3NjaG9sYXJfYmFkZ2UoYXV0aG9yWydjaXRlZGJ5J10pCiAgICBwcmludCgiR29vZ2xlIFNjaG9sYXIgZGF0YSB1cGRhdGVkIGRpcmVjdGx5OiIsIGF1dGhvclsnY2l0ZWRieSddKQoKCmRlZiB3cml0ZV9zY2hvbGFyX2JhZGdlKGNpdGF0aW9ucyk6CiAgICBpZiBub3QgaXNpbnN0YW5jZShjaXRhdGlvbnMsIGludCkgb3IgY2l0YXRpb25zIDwgMDoKICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYiSW52YWxpZCBHb29nbGUgU2Nob2xhciBjaXRhdGlvbiBjb3VudDoge2NpdGF0aW9ucyFyfSIpCgogICAgc2hpZWxkaW9fZGF0YSA9IHsKICAgICAgICAic2NoZW1hVmVyc2lvbiI6IDEsCiAgICAgICAgImxhYmVsIjogImNpdGF0aW9ucyIsCiAgICAgICAgIm1lc3NhZ2UiOiBzdHIoY2l0YXRpb25zKSwKICAgIH0KCiAgICB3cml0ZV9qc29uX2F0b21pYygnLi9hc3NldHMvZ3NfZGF0YV9zaGllbGRzaW8uanNvbicsIHNoaWVsZGlvX2RhdGEpCgoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQojICBHaXRIdWIgc3RhcnMg57uf6K6hCiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KZGVmIGdldF9yZXBvX3N0YXJzKHJlcG9fZnVsbF9uYW1lKToKICAgICIiIui/lOWbniByZXBvIHN0YXIg5pWwIiIiCiAgICB1cmwgPSBmImh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3Mve3JlcG9fZnVsbF9uYW1lfSIKICAgIGhlYWRlcnMgPSB7fQogICAgZ2l0aHViX3Rva2VuID0gb3MuZW52aXJvbi5nZXQoIkdJVEhVQl9UT0tFTiIpCiAgICBpZiBnaXRodWJfdG9rZW46CiAgICAgICAgaGVhZGVyc1siQXV0aG9yaXphdGlvbiJdID0gZiJCZWFyZXIge2dpdGh1Yl90b2tlbn0iCgogICAgdHJ5OgogICAgICAgIHJlc3AgPSByZXF1ZXN0cy5nZXQodXJsLCBoZWFkZXJzPWhlYWRlcnMsIHRpbWVvdXQ9MTIpCiAgICBleGNlcHQgcmVxdWVzdHMuUmVxdWVzdEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihmIkdpdEh1YiByZXF1ZXN0IGZhaWxlZCBmb3Ige3JlcG9fZnVsbF9uYW1lfToge2V9IikgZnJvbSBlCgogICAgaWYgcmVzcC5zdGF0dXNfY29kZSAhPSAyMDA6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKAogICAgICAgICAgICBmIkdpdEh1YiByZXF1ZXN0IGZhaWxlZCBmb3Ige3JlcG9fZnVsbF9uYW1lfTogSFRUUCB7cmVzcC5zdGF0dXNfY29kZX0iCiAgICAgICAgKQoKICAgIGRhdGEgPSByZXNwLmpzb24oKQogICAgcmV0dXJuIGRhdGEuZ2V0KCJzdGFyZ2F6ZXJzX2NvdW50IiwgMCkKCgpkZWYgZ2V0X2dpdGh1YihyZXBvX2xpc3QpOgogICAgdG90YWwgPSAwCiAgICBmb3IgcmVwbyBpbiByZXBvX2xpc3Q6CiAgICAgICAgc3RhcnMgPSBnZXRfcmVwb19zdGFycyhyZXBvKQogICAgICAgIHRvdGFsICs9IHN0YXJzCgogICAgc2hpZWxkaW9fZGF0YSA9IHsKICAgICAgICAic2NoZW1hVmVyc2lvbiI6IDEsCiAgICAgICAgImxhYmVsIjogInN0YXJzIiwKICAgICAgICAibWVzc2FnZSI6IGYie3RvdGFsfSIsCiAgICB9CgogICAgd3JpdGVfanNvbl9hdG9taWMoJy4vYXNzZXRzL3N0YXJzX2RhdGFfc2hpZWxkc2lvLmpzb24nLCBzaGllbGRpb19kYXRhKQoKICAgIHByaW50KCJHaXRIdWIgc3RhcnMg5pWw5o2u5bey5pu05paw77yM5oC7IHN0YXJzID0iLCB0b3RhbCkKCgpkZWYgYmFkZ2VfZmlsZW5hbWUocmVwb19mdWxsX25hbWUpOgogICAgcmV0dXJuIHJlcG9fZnVsbF9uYW1lLnJlcGxhY2UoIi8iLCAiX18iKSArICIuanNvbiIKCgpkZWYgZ2V0X3Byb2plY3Rfc3RhcnMocHJvamVjdF9saXN0KToKICAgIHByb2plY3RzID0gW10KICAgIGJhZGdlX2RhdGEgPSBbXQoKICAgIGZvciBwcm9qZWN0IGluIHByb2plY3RfbGlzdDoKICAgICAgICBzdGFycyA9IGdldF9yZXBvX3N0YXJzKHByb2plY3RbInJlcG8iXSkKICAgICAgICBwcm9qZWN0cy5hcHBlbmQoewogICAgICAgICAgICAibmFtZSI6IHByb2plY3RbIm5hbWUiXSwKICAgICAgICAgICAgInJlcG8iOiBwcm9qZWN0WyJyZXBvIl0sCiAgICAgICAgICAgICJodG1sX3VybCI6IGYiaHR0cHM6Ly9naXRodWIuY29tL3twcm9qZWN0WydyZXBvJ119IiwKICAgICAgICAgICAgInN0YXJnYXplcnNfY291bnQiOiBzdGFycywKICAgICAgICB9KQogICAgICAgIGJhZGdlX2RhdGEuYXBwZW5kKChwcm9qZWN0WyJyZXBvIl0sIHsKICAgICAgICAgICAgInNjaGVtYVZlcnNpb24iOiAxLAogICAgICAgICAgICAibGFiZWwiOiAic3RhcnMiLAogICAgICAgICAgICAibWVzc2FnZSI6IGYie3N0YXJzfSIsCiAgICAgICAgICAgICJjb2xvciI6ICJ5ZWxsb3ciLAogICAgICAgICAgICAibG9nbyI6ICJnaXRodWIiLAogICAgICAgICAgICAic3R5bGUiOiAiZmxhdC1zcXVhcmUiLAogICAgICAgICAgICAiY2FjaGVTZWNvbmRzIjogMzYwMCwKICAgICAgICB9KSkKCiAgICB3cml0ZV9qc29uX2F0b21pYygnLi9hc3NldHMvcHJvamVjdF9zdGFycy5qc29uJywgewogICAgICAgICJ1cGRhdGVkIjogZGF0ZXRpbWUubm93KCkuaXNvZm9ybWF0KCksCiAgICAgICAgInByb2plY3RzIjogcHJvamVjdHMsCiAgICB9KQogICAgZm9yIHJlcG8sIHNoaWVsZGlvX2RhdGEgaW4gYmFkZ2VfZGF0YToKICAgICAgICB3cml0ZV9qc29uX2F0b21pYyhmJy4vYXNzZXRzL3Byb2plY3Rfc3RhcnNfYmFkZ2VzL3tiYWRnZV9maWxlbmFtZShyZXBvKX0nLCBzaGllbGRpb19kYXRhKQoKICAgIHByaW50KCJQcm9qZWN0cyBzdGFycyDmlbDmja7lt7Lmm7TmlrDvvIzpobnnm67mlbAgPSIsIGxlbihwcm9qZWN0cykpCgoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQojICDopoHnu5/orqHnmoTku5PlupPliJfooagKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQpyZXBvcyA9IFsKICAgICJuaWNlZG9jdG9yMTIzL0dhc3RyaXRpcy1NSUwtcGF0aG9sb2d5IiwKICAgICJuaWNlZG9jdG9yMTIzL0FuLUludGVycHJldGFibGUtTUwtTW9kZWwtZm9yLVByZWRpY3RpbmctT25lLVllYXItQ29tcGxpY2F0aW9ucy1SaXNrLWluLUNEIgpdCgpwcm9qZWN0X3JlcG9zID0gWwogICAgeyJuYW1lIjogIkdhc3RyaXRpcy1NSUwtcGF0aG9sb2d5IiwgInJlcG8iOiAibmljZWRvY3RvcjEyMy9HYXN0cml0aXMtTUlMLXBhdGhvbG9neSJ9LApdCgoKIyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQojICBNYWluIGVudHJ5IHBvaW50CiMgPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0KaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPSJVcGRhdGUgaG9tZXBhZ2UgY2l0YXRpb24gYW5kIHN0YXIgZGF0YSIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KAogICAgICAgICJ0YXJnZXQiLAogICAgICAgIG5hcmdzPSI/IiwKICAgICAgICBjaG9pY2VzPSgiYWxsIiwgInNjaG9sYXIiLCAiZ2l0aHViIiksCiAgICAgICAgZGVmYXVsdD0iYWxsIiwKICAgICAgICBoZWxwPSJkYXRhIHNvdXJjZSB0byB1cGRhdGUgKGRlZmF1bHQ6IGFsbCkiLAogICAgKQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKCiAgICBzY2hvbGFyX2Vycm9yID0gTm9uZQogICAgaWYgYXJncy50YXJnZXQgaW4gKCJhbGwiLCAic2Nob2xhciIpOgogICAgICAgIHRyeToKICAgICAgICAgICAgZ2V0X3NjaG9sYXIoKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOgogICAgICAgICAgICBpZiBhcmdzLnRhcmdldCA9PSAic2Nob2xhciI6CiAgICAgICAgICAgICAgICByYWlzZQogICAgICAgICAgICBzY2hvbGFyX2Vycm9yID0gZXhjCiAgICAgICAgICAgIHByaW50KCJHb29nbGUgU2Nob2xhciB1cGRhdGUgZmFpbGVkOyBjb250aW51aW5nIHdpdGggR2l0SHViIGRhdGE6IiwgZXhjKQoKICAgIGlmIGFyZ3MudGFyZ2V0IGluICgiYWxsIiwgImdpdGh1YiIpOgogICAgICAgIGdldF9naXRodWIocmVwb3MpCiAgICAgICAgZ2V0X3Byb2plY3Rfc3RhcnMocHJvamVjdF9yZXBvcykKCiAgICBpZiBzY2hvbGFyX2Vycm9yOgogICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcigiR29vZ2xlIFNjaG9sYXIgdXBkYXRlIGZhaWxlZCIpIGZyb20gc2Nob2xhcl9lcnJvcgo=
+import argparse
+import json
+from datetime import datetime
+import os
+import requests
+import signal
+from pathlib import Path
+
+# =====================================================
+#  Owner settings: change these two values when the profile moves.
+# =====================================================
+SCHOLAR_AUTHOR_ID = "DnJJOXIAAAAJ"   # https://scholar.google.com/citations?user=DnJJOXIAAAAJ
+
+# =====================================================
+#  全局超时控制（用于限制整个 scholarly 流程最多 60 秒）
+# =====================================================
+class TimeoutException(Exception):
+    pass
+
+def timeout_handler(signum, frame):
+    raise TimeoutException()
+
+
+def write_json_atomic(path, data):
+    """Replace badge data only after the new JSON has been fully written."""
+    output_path = Path(path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = output_path.with_suffix(output_path.suffix + ".tmp")
+    with tmp_path.open('w') as f:
+        json.dump(data, f, ensure_ascii=False)
+    tmp_path.replace(output_path)
+
+
+# =====================================================
+#  Google Scholar citation update (SerpApi preferred, direct access fallback)
+# =====================================================
+def get_scholar():
+    serpapi_key = os.environ.get("SERPAPI_KEY")
+    if serpapi_key:
+        response = requests.get(
+            "https://serpapi.com/search.json",
+            params={
+                "engine": "google_scholar_author",
+                "author_id": SCHOLAR_AUTHOR_ID,
+                "api_key": serpapi_key,
+            },
+            timeout=30,
+        )
+        response.raise_for_status()
+        data = response.json()
+        table = data.get("cited_by", {}).get("table", [])
+        citations = table[0].get("citations", {}).get("all") if table else None
+        try:
+            citations = int(citations)
+        except (TypeError, ValueError) as exc:
+            raise RuntimeError("SerpApi response did not contain a citation count")
+        write_scholar_badge(citations)
+        print("Google Scholar data updated through SerpApi:", citations)
+        return
+
+    print("SERPAPI_KEY is not configured; falling back to direct Google Scholar access")
+    from scholarly import scholarly
+
+    # 设置整个 get_scholar 的超时时间（单位：秒）
+    signal.signal(signal.SIGALRM, timeout_handler)
+    signal.alarm(60)
+
+    try:
+        scholarly.set_timeout(10)
+        scholarly.set_retries(1)
+        author = scholarly.search_author_id(SCHOLAR_AUTHOR_ID)
+        scholarly.fill(author, sections=['basics', 'indices', 'counts'])
+    except TimeoutException as exc:
+        raise RuntimeError("Google Scholar request exceeded 60 seconds") from exc
+    finally:
+        signal.alarm(0)
+
+    write_scholar_badge(author['citedby'])
+    print("Google Scholar data updated directly:", author['citedby'])
+
+
+def write_scholar_badge(citations):
+    if not isinstance(citations, int) or citations < 0:
+        raise ValueError(f"Invalid Google Scholar citation count: {citations!r}")
+
+    shieldio_data = {
+        "schemaVersion": 1,
+        "label": "citations",
+        "message": str(citations),
+    }
+
+    write_json_atomic('./assets/gs_data_shieldsio.json', shieldio_data)
+
+
+# =====================================================
+#  GitHub stars 统计
+# =====================================================
+def get_repo_stars(repo_full_name):
+    """返回 repo star 数"""
+    url = f"https://api.github.com/repos/{repo_full_name}"
+    headers = {}
+    github_token = os.environ.get("GITHUB_TOKEN")
+    if github_token:
+        headers["Authorization"] = f"Bearer {github_token}"
+
+    try:
+        resp = requests.get(url, headers=headers, timeout=12)
+    except requests.RequestException as e:
+        raise RuntimeError(f"GitHub request failed for {repo_full_name}: {e}") from e
+
+    if resp.status_code != 200:
+        raise RuntimeError(
+            f"GitHub request failed for {repo_full_name}: HTTP {resp.status_code}"
+        )
+
+    data = resp.json()
+    return data.get("stargazers_count", 0)
+
+
+def get_github(repo_list):
+    total = 0
+    for repo in repo_list:
+        stars = get_repo_stars(repo)
+        total += stars
+
+    shieldio_data = {
+        "schemaVersion": 1,
+        "label": "stars",
+        "message": f"{total}",
+    }
+
+    write_json_atomic('./assets/stars_data_shieldsio.json', shieldio_data)
+
+    print("GitHub stars 数据已更新，总 stars =", total)
+
+
+def badge_filename(repo_full_name):
+    return repo_full_name.replace("/", "__") + ".json"
+
+
+def get_project_stars(project_list):
+    projects = []
+    badge_data = []
+
+    for project in project_list:
+        stars = get_repo_stars(project["repo"])
+        projects.append({
+            "name": project["name"],
+            "repo": project["repo"],
+            "html_url": f"https://github.com/{project['repo']}",
+            "stargazers_count": stars,
+        })
+        badge_data.append((project["repo"], {
+            "schemaVersion": 1,
+            "label": "stars",
+            "message": f"{stars}",
+            "color": "yellow",
+            "logo": "github",
+            "style": "flat-square",
+            "cacheSeconds": 3600,
+        }))
+
+    write_json_atomic('./assets/project_stars.json', {
+        "updated": datetime.now().isoformat(),
+        "projects": projects,
+    })
+    for repo, shieldio_data in badge_data:
+        write_json_atomic(f'./assets/project_stars_badges/{badge_filename(repo)}', shieldio_data)
+
+    print("Projects stars 数据已更新，项目数 =", len(projects))
+
+
+# =====================================================
+#  要统计的仓库列表
+# =====================================================
+repos = [
+    "nicedoctor123/Gastritis-MIL-pathology",
+    "nicedoctor123/An-Interpretable-ML-Model-for-Predicting-One-Year-Complications-Risk-in-CD"
+]
+
+project_repos = [
+    {"name": "Gastritis-MIL-pathology", "repo": "nicedoctor123/Gastritis-MIL-pathology"},
+]
+
+
+# =====================================================
+#  Main entry point
+# =====================================================
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Update homepage citation and star data")
+    parser.add_argument(
+        "target",
+        nargs="?",
+        choices=("all", "scholar", "github"),
+        default="all",
+        help="data source to update (default: all)",
+    )
+    args = parser.parse_args()
+
+    scholar_error = None
+    if args.target in ("all", "scholar"):
+        try:
+            get_scholar()
+        except Exception as exc:
+            if args.target == "scholar":
+                raise
+            scholar_error = exc
+            print("Google Scholar update failed; continuing with GitHub data:", exc)
+
+    if args.target in ("all", "github"):
+        get_github(repos)
+        get_project_stars(project_repos)
+
+    if scholar_error:
+        raise RuntimeError("Google Scholar update failed") from scholar_error
